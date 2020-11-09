@@ -1,1 +1,2 @@
-//todo présente les différentes maquettes. A faire après basculement vers GitHub !
+//todo présente les différentes maquettes. 
+Voir avec le métier pour obtenir un Drive...
