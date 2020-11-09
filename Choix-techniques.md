@@ -7,3 +7,10 @@
 - **IsAdministratorGuardService** : permet de vérifier si l'utilisateur est authentifié en tant qu'administrateur : `.isAdministrator()`. Sert également de *guard* sur les navigations.
 - **EnsureAuthenticatedService** : *guard* sur les navigations pour vérifier que l'utilisateur est authentifié.
 - **AuthenticationHttpInterceptorService** : Injecte le *Token* dans les requêtes et gère les erreurs 401 (erreur d'authentification) sur le serveur. Note : l'injection est actuellement désactivée au profit de la librairie *angular-jwt*.
+
+# Serveur d'API REST local
+En mode développement, la librairie [Json-Server](https://github.com/typicode/json-server) permet, le cas échéant, de simuler le serveur Flask et donc de s'en passer. Cette librairie lance un serveur (node) d'API REST en local. Il se base sur un fichier json pour exposer des endpoints et partager des données. De plus, un système de middleware (fichier JS) permet également de réagir dynamiquement aux requêtes. Cela est d'ailleurs exploité pour fournir un Token JWT valide ; grâce à la librairie [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken).
+
+Pour exploiter cette librairie, un sous-répertoire 'api' a été ajouté à la solution. Il contient un middleware ('middlewareJsonServer.js'), la configuration des endpoints ('db.json') et un fichier définissant la route principale ('routes.json'). Les développeurs pourront définir les endpoints et les données à retourner dans 'db.json', voir modifier 'middlewareJsonServer.js' si une interception HTTP est nécessaire, pour un besoin spécifique. Pour lancer le serveur, il suffit de lancer la commande `npm run api` dans un terminal, sur le dossier de la solution. Par défaut, le port utilisé est le 5000 ; cela est modifiable dans 'package.json -> script -> api -> port'.
+
+Pour davantage d'information, reportez-vous sur la page GitHub de la librairie.
