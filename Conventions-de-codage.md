@@ -5,7 +5,7 @@
 - Les commentaires pour les **commits** : en français ou en anglais.
 
 # Bonnes pratiques
-- Utiliser le **CLI d'Angular**.
+- Utiliser la **CLI d'Angular**.
 - **Respecter la structure** fournie par l'équipe.
 - Suivre ces **recommandations** : [coder proprement](https://drive.google.com/file/d/1HM8CxBwhMtLN5msqiGhsFgY_Z8h8BgIu/view?usp=sharing).
 - Ne *commiter* que lorsque votre **code compile** et avec des tests unitaires *au vert* ; ou indiquer le dans le commentaire du *commit*.
