@@ -1,0 +1,26 @@
+# Lexique métier 
+## Entités
+- **Projet** : _à remplir_
+- **Financement** _(réf. : "Appli CBNA - Note d'explication")_ : correspond à une **commande d'un financeur** avec lequel une convention est établie. Un projet peut comporter plusieurs financements.
+- **Recette** / recette comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
+- **Montant affecté** / **affectation** : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
+- **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule.
+- **Financeur** : organisme fournissant un financement à un projet.
+
+## Statuts
+- **Projet soldé** / **Financement soldé** _(réf. : Réf1)_ : cela correspond précisément au titrage de la dernière recette d’un financement. On peut donc dire que **le projet, son activité et son financement sont clos**.
+- **Financement** _(réf. : Réf1)_ : l’année d’affectation comptable correspond à l’année d’encaissement dans 95 % des cas. Mais il reste possible de rattacher comptablement une recette à une année différente de celle de l’encaissement. D’où 3 statuts pour un financement :
+    - Financement **actif non totalement rattaché** (ANTR) : il reste une ou plusieurs recettes à facturer.
+    - Financement **actif totalement rattaché** (ATR) : toutes les recettes sont facturées et rattachées comptablement à une année mais au moins une recette n’est pas encaissée. Il y aura donc des titres de régularisation à réaliser.
+    - Financement **soldé** : Tous les titres sont réalisés.
+
+## Lexique
+- **Titrage** _(réf. : Réf1)_ : acte comptable qui **enregistre une recette et qui la rend quasi-définitive** (il y a toujours possibilité d’annuler un titre de recette mais c’est à éviter) **même si la recette n’est pas encaissée**.
+Concrètement, lorsqu’il s’agit d’une facture de prestation, la recette est titrée en même temps que la facturation (et donc avant encaissement). Lorsqu’il s’agit d’une demande d’acompte ou de solde pour une subvention, la recette est titrée à l’encaissement. 
+- **entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Ces valeurs sont utilisées par le rapport 'bilan'.
+- La **date de solde** d'un financement est la date effective où ce financement est considéré comme soldé.
+- La **date limite de solde** d’un financement est la date de solde prévisionnelle, en début du financement.
+
+## Références
+- Réf1 : [Document issu du mail de Bertrand L. du 2/10/20](https://drive.google.com/file/d/18pTXInyc4iEQWEBs10Opmp3kUzs1so28/view?usp=sharing)
+- Réf2 : [Note d'explication n°3](https://drive.google.com/file/d/1b5KxsA24kuBbDK4Am7Ua3eavnXgH1fai/view?usp=sharing)
