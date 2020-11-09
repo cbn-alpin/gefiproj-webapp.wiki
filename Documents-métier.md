@@ -1,2 +1,3 @@
 //todo 
-Y référencer tous les documents métier : explications, réponses, CR. A faire après basculement sur GitHub !
+Y référencer tous les documents métier : explications, réponses, CR. 
+Voir avec le métier pour obtenir un Drive...
