@@ -22,4 +22,4 @@ Gestion de sa branche :
 - (pt5) Fin du développement : nettoyer ses commits (wip, ...) `git rebase -i` -> merge dans develop (etc.) `git flow feature finish <id Jira>_..` 
 - (pt6) Pousser develop sur le repo distant `git push`
 
-Attention : jamais de rebase sur develop, ou master !
+Attention : jamais de rebase sur develop, ou master ! Le pt4 doit se faire après un rebase (ou sans rebase), pas avant, sinon, ensuite, il faudra forcer le push (`-f`). Bonne pratique : beaucoup de commits et quelques pushs.
