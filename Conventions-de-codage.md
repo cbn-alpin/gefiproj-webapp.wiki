@@ -18,8 +18,18 @@ Gestion de sa branche :
 - (pt1) Création de sa branche de feature : `git flow feature start <id Jira>_..`
 - (pt2) Développement -> commit(s) **si compile** (et si possible avec des tests unitaires OK) -> pt2 ou pt3
 - (pt3) Régulièrement, **récupérer les modifications depuis develop** : mise à jour de develop `git checkout develop`, `git pull` -> rebase sur feature (pour garder un historique *propre* et avoir une branche partant sur du code *à jour*) `git checkout feature/<id Jira>_..`, `git rebase develop` -> gérer conflits (resolve + commit) -> pt4
-- (pt4) Pousser sa branche sur le repo distant -> pt2 ou pt5
-- (pt5) Fin du développement : nettoyer ses commits (wip, ...) `git rebase -i` -> merge dans develop (etc.) `git flow feature finish <id Jira>_..` 
+- (pt4) Pousser sa branche sur le repo distant `git push` -> pt2 ou pt5
+- (pt5) Fin du développement : nettoyer ses commits (wip, ...) `git rebase -i` (notamment `reword` et `fixup`) -> merge dans develop (etc.) `git flow feature finish <id Jira>_..` 
 - (pt6) Pousser develop sur le repo distant `git push`
 
-Attention : jamais de rebase sur develop, ou master ! Le pt4 doit se faire après un rebase (ou sans rebase), pas avant, sinon, ensuite, il faudra forcer le push (`-f`). Bonne pratique : beaucoup de commits et quelques pushs.
+Attention : **jamais de rebase sur develop, ou master** ! Le pt4 doit se faire après un rebase (ou sans rebase), pas avant, sinon, ensuite, il faudra forcer le push (`-f`). Bonne pratique : beaucoup de commits et quelques pushs.
+
+Commandes dans l'éditeur de `git rebase -i` :
+- `pick` : mode par défaut, ne fait rien.
+- **`reword`** : permet de changer le commentaire sur 1 commit. *(après fermeture de l'éditeur)*
+- `squash` et **`fixup`** : fusion de 2 commits (la ligne avec la commande, avec la ligne qui la précède). Note : `squash` fusionne aussi les commentaires ; à éviter. *(après fermeture de l'éditeur)*
+- `edit` : découpe 1 commit. *(après fermeture de l'éditeur)*
+- pour supprimer 1 commit, il suffit de supprimer la ligne. *(après fermeture de l'éditeur)*
+- pour changer l'ordre des commits, il suffit de déplacer leur ligne. Attention : à éviter ! *(après fermeture de l'éditeur)*
+
+Ces modifications seront exécutées après sauvegarde et fermeture de l'éditeur.
