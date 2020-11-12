@@ -14,9 +14,12 @@
 # Git
 L'équipe gère les branches en suivant le modèle **GitFlow**, en se limitant aux branches `master`, `develop` et des branches `feature/<id Jira>_..`. [Mémo](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
 
-Gestion de sa branche : EN CONSTRUCTION
+Gestion de sa branche :
 - (pt1) Création de sa branche de feature : `git flow feature start <id Jira>_..`
-- (pt2) Dév -> commit(s) -> pt2 ou pt3
-- (pt3) Régulièrement : mise à jour de Develop (`git develop`) -> rebase votre branche de feature -> gérer conflits (résolve + commit) -> pt4
-- (pt4) Pousser sa branche -> pt2 ou pt5
-- (pt4) Fin du développement : nettoyer ses commits (wip, ...) `git rebase -i` -> `git flow feature finish <id Jira>_..` -> pousser develop `git push`
+- (pt2) Développement -> commit(s) **si compile** (et si possible avec des tests unitaires OK) -> pt2 ou pt3
+- (pt3) Régulièrement, **récupérer les modifications depuis develop** : mise à jour de develop `git checkout develop`, `git pull` -> rebase sur feature (pour garder un historique *propre* et avoir une branche partant sur du code *à jour*) `git checkout feature/<id Jira>_..`, `git rebase develop` -> gérer conflits (resolve + commit) -> pt4
+- (pt4) Pousser sa branche sur le repo distant -> pt2 ou pt5
+- (pt5) Fin du développement : nettoyer ses commits (wip, ...) `git rebase -i` -> merge dans develop (etc.) `git flow feature finish <id Jira>_..` 
+- (pt6) Pousser develop sur le repo distant `git push`
+
+Attention : jamais de rebase sur develop, ou master !
