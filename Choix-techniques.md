@@ -7,6 +7,7 @@
 - **IsAdministratorGuardService** : permet de vérifier si l'utilisateur est authentifié en tant qu'administrateur : `.isAdministrator()`. Sert également de *guard* sur les navigations.
 - **EnsureAuthenticatedService** : *guard* sur les navigations pour vérifier que l'utilisateur est authentifié.
 - **AuthenticationHttpInterceptorService** : Injecte le *Token* dans les requêtes et gère les erreurs 401 (erreur d'authentification) sur le serveur. Note : l'injection est actuellement désactivée au profit de la librairie *angular-jwt*.
+- **SpinnerService** : permet d'afficher un spinner d'attente. Méthodes : `.show()`, `.hide()`.
 
 # Service de requêtes
 Les développeurs pourront utiliser une instance de la classe `CrudService<T>` pour faciliter leur gestion du CRUD avec le serveur. Le service `ProjetsService` présente un exemple d'utilisation.
