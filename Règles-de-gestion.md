@@ -1,3 +1,9 @@
+# Droit d'accès et de modification
+- Les utilisateurs de l'application devront être authentifiés avec un compte préalablement créé par un administrateur. Seul la page de connexion est accessible sans authentification. _(Réunion du 6/10)_
+- Les administrateurs peuvent accéder à toutes les pages de l'application et peuvent tout modifier dans l'application. 
+- Les autres utilisateurs n'auront qu'un accès en lecture dans l'application. La page de gestion des utilisateurs ne leur sera pas accessible. _(Réunion du 6/10)_
+- Un responsable projet peut, sur un de ses projets, modifier un commentaire (dédié au responsable) sur un financement de ce projet. _(Réunion du 6/10)_
+
 # Projet
 ## Statut
 - L'administrateur doit pouvoir modifier le statut du projet, même quand le projet est soldé.
