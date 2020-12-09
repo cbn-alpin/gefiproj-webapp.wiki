@@ -2,8 +2,8 @@
 ## Entités
 - **Projet** : travaux réalisés par le conservatoire pour un sujet donné. Ils sont financés par des **financeurs** qui amènent un ou plusieurs **financements** par le biais de **recettes** financières **affectées** aux phases de ces travaux.
 - **Financement** _(réf. : "Appli CBNA - Note d'explication")_ : correspond à une **commande d'un financeur** avec lequel une convention est établie. Un projet peut comporter plusieurs financements.
-- **Recette** / recette comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
-- **Montant affecté** / **affectation** : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
+- **Recette** / recette comptable / affectation comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
+- **Montant affecté** / **affectation** / affectation financière : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
 - **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule.
 - **Financeur** : organisme fournissant un financement à un projet.
 
