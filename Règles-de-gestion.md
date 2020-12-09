@@ -8,6 +8,8 @@
 ## Statut
 - L'administrateur doit pouvoir modifier le statut du projet, même quand le projet est soldé.
 - Le statut « soldé » d’un projet doit empêcher toute modification. Néanmoins, le statut doit pouvoir être changé de manière à permettre, de manière exceptionnelle, des changements sous le statut « non soldé ». _(note d'explication 3)_
+## Responsable
+- Seuls les utilisateurs actifs peuvent être responsable sur un projet. Classer les propositions par ordre alphabétique de nom. _(Description des champs)_
 ## Date de solde
 - La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11)_
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
@@ -17,3 +19,5 @@
 
 # Recette
 - S’il y a 2 facturations dans l’année n pour un même contrat, les 2 facturations constituent une recette (de l’année) unique. _(note d'explication 2)_
+- On doit avoir somme des recettes <= montant du financement. _(Description des champs)_
+- Année >= date arrêté ou commande. _(Description des champs)_
