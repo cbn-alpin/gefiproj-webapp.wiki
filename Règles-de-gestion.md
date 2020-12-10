@@ -38,7 +38,7 @@
 - Année >= date arrêté ou commande. _(Description des champs)_
 
 # Montant affecté
-- Montants affectés <= recette. _(Description des champs)_
+- Montants affectés <= la recette correspondante. _(Description des champs)_
 
 # Financeur
 - Le nom doit être unique. _(Description des champs)_
