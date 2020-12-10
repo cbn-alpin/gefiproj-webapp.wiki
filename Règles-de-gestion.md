@@ -29,9 +29,8 @@
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
 
 ## Date de solde
-- La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11)_
+- La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11 + Description des champs)_
 - Date de solde > Date arrêté ou commande. _(Description des champs)_
-- Peut être définie uniquement si le projet est soldé. _(Description des champs)_
 
 # Recette
 - S’il y a 2 facturations dans l’année n pour un même contrat, les 2 facturations constituent une recette (de l’année) unique. _(note d'explication 2)_
