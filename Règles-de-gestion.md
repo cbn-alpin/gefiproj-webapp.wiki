@@ -13,6 +13,7 @@
 # Projet
 ## Code
 - Son code doit être unique. _(Description des champs)_
+- Il s'agit de 5 chiffres. Les 2ers représentent l'année de création du projet, les autres un compteur. _(Description des champs & compte rendu de la réunion du 08/01/21)_
 
 ## Nom
 - Son nom doit être unique. _(Description des champs)_
