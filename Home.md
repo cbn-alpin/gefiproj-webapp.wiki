@@ -6,6 +6,9 @@ financières variées (Europe, Etat, collectivités, prestations…).
 
 Le CBNA a identifié depuis quelques années un besoin de concevoir et développer une **application centralisée de gestion de son portefeuille de projets** dans les technologies web contemporaines. Ce développement a été proposé à des étudiants de **MIAGE M2** dans le cadre de leurs études.
 
+# Site Web
+[GeFiProj](https://gefiproj.cbn-alpin.fr/)
+
 # Menu
 - [**Lexique**](./Lexique).
 - [**Documents métier**](./Documents-métier), EN CONSTRUCTION.
