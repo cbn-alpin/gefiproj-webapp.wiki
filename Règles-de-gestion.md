@@ -1,11 +1,16 @@
 # Droit d'accès et de modification - Utilisateur
-- Les utilisateurs de l'application devront être authentifiés avec un compte préalablement créé par un administrateur. Seul la page de connexion est accessible sans authentification. _(Réunion du 6/10)_
+- Les utilisateurs de l'application devront être authentifiés avec un compte préalablement créé par un administrateur. De plus, ils devront être dits 'actifs'. Seul la page de connexion est accessible sans authentification. _(Réunion du 6/10)_
 - Les administrateurs peuvent accéder à toutes les pages de l'application et peuvent tout modifier dans l'application. 
-- Les autres utilisateurs n'auront qu'un accès en lecture dans l'application. La page de gestion des utilisateurs ne leur sera pas accessible. _(Réunion du 6/10)_
+- Les autres utilisateurs (rôle "consultation") n'auront qu'un accès en lecture dans l'application. La page de gestion des utilisateurs ne leur sera pas accessible. _(Réunion du 6/10)_
 - Un responsable projet peut, sur un de ses projets, modifier un commentaire (dédié au responsable) sur un financement de ce projet. _(Réunion du 6/10)_
 
 # Utilisateur
 - Ses initiales doivent être uniques. _(Description des champs)_
+- Seuls les administrateurs peuvent voir, créer, modifier, ou désactiver un utilisateur.
+- Seul un administrateur peut changer les droits d'un autre utilisateur.
+- Par défaut, à sa création dans le système, un utilisateur doit être consultant.
+- Un utilisateur ne peut pas être supprimé, par contre il peut être désactivé par un administrateur.
+- Un utilisateur désactivé ne doit pas avoir accès à l'application (hors page de connexion).
 
 ## Responsable (un utilisateur particulier sur les projets qu'il gère)
 - Seuls les utilisateurs actifs peuvent être responsable sur un projet. Classer les propositions par ordre alphabétique de nom. _(Description des champs)_
