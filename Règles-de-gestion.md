@@ -6,6 +6,7 @@
 
 # Utilisateur
 - Ses initiales doivent être uniques. _(Description des champs)_
+- Son adresse mail doit être unique.
 - Seuls les administrateurs peuvent voir, créer, modifier, ou désactiver un utilisateur.
 - Seul un administrateur peut changer les droits d'un autre utilisateur.
 - Par défaut, à sa création dans le système, un utilisateur doit être consultant.
