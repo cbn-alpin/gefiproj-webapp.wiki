@@ -5,9 +5,9 @@
 - **Financeur** : organisme fournissant un financement à un projet.
 - **Recette** / affectation comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
 - **Montant affecté** / **affectation** / affectation financière : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
-- **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule.
-- **Entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Ces valeurs sont utilisées par le rapport 'bilan'.
-- **Recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Cette donnée est exploitée dans le bilan "bilans par années".
+- **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule. Cette donnée est exploitée dans le bilan "suivi des bilans financiers".
+- **Entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Cette donnée est exploitée dans le bilan "suivi des bilans financiers". Chaque enregistrement est composé d'une année de recette, de son année d'affectation et d'un montant. Cela permet d'injecter des affectations antérieures à la mise en production de l'application.
+- **Recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Cette donnée est exploitée dans le bilan "suivi des bilans financiers". Chaque enregistrement est composé de l'année où appliquer la recette et de son montant.
 
 ## Statuts
 - **Projet soldé** / **Financement soldé** _(réf. : Réf1)_ : cela correspond précisément au titrage de la dernière recette d’un financement. On peut donc dire que **le projet, son activité et son financement sont clos**.
