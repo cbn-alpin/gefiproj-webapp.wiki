@@ -7,7 +7,7 @@
 - **Montant affecté** / **affectation** / affectation financière : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
 - **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule. Cette donnée est exploitée dans le bilan "suivi des bilans financiers".
 - **Entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Chaque enregistrement est composé d'une année de recette, de son année d'affectation et d'un montant. Cela permet d'injecter des affectations antérieures à la mise en production de l'application. Cette donnée est exploitée dans le bilan "suivi des bilans financiers".
-- **Recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Chaque enregistrement est composé de l'année où appliquer la recette et de son montant. Cette donnée est exploitée dans le bilan "suivi des bilans financiers".
+- **Recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Avant le solde comptable de l’année, le montant correspond à la somme des recettes de cette année. Après le solde comptable de l’année, il correspond aux recettes comptables réelles et doit être figé. Chaque enregistrement est composé de l'année où appliquer la recette et de son montant. Cette donnée est exploitée dans le bilan "suivi des bilans financiers".
 
 ## Statuts
 - **Projet soldé** / **Financement soldé** _(réf. : Réf1)_ : cela correspond précisément au titrage de la dernière recette d’un financement. On peut donc dire que **le projet, son activité et son financement sont clos**.
