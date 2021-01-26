@@ -3,11 +3,11 @@
 - **Projet** : travaux réalisés par le conservatoire pour un sujet donné. Ils sont financés par des **financeurs** qui amènent un ou plusieurs **financements** par le biais de **recettes** financières **affectées** aux phases de ces travaux.
 - **Financement** _(réf. : "Appli CBNA - Note d'explication")_ : correspond à une **commande d'un financeur** avec lequel une convention est établie. Un projet peut comporter plusieurs financements.
 - **Financeur** : organisme fournissant un financement à un projet.
-- **Recette** / recette comptable / affectation comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
+- **Recette** / affectation comptable : total des **encaissements/facturations** (prévisionnels ou effectifs) **sur une année de réception** vis-à-vis d’un financement. Un financement pourra donner lieu à plusieurs recettes et chaque recette peut comporter plusieurs encaissements.
 - **Montant affecté** / **affectation** / affectation financière : correspond aux **répartitions d’un financement sur l’activité réelle pour une année** donnée. Il pourra y avoir plusieurs affectations pour une recette.
 - **Dépense** : total des dépenses sur une année. Il s’agit d’une valeur monétaire sans chiffre après la virgule.
-- **entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Ces valeurs sont utilisées par le rapport 'bilan'.
-- **recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Cette donnée est exploitée dans le bilan "bilans par années".
+- **Entrées/sorties** _(réf. : Réf2)_ : recettes annuelles à appliquer dans des affectations, sur la même année ou sur une année différente. Ces valeurs sont utilisées par le rapport 'bilan'.
+- **Recette comptable** _(réf. : Réf3)_ : recette définie par CBNA pour une année donnée. Cette donnée est exploitée dans le bilan "bilans par années".
 
 ## Statuts
 - **Projet soldé** / **Financement soldé** _(réf. : Réf1)_ : cela correspond précisément au titrage de la dernière recette d’un financement. On peut donc dire que **le projet, son activité et son financement sont clos**.
