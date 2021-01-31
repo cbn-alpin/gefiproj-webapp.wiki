@@ -46,6 +46,7 @@
 
 # Montant affecté
 - Montants affectés <= la recette correspondante. _(Description des champs)_
+- L'année d'affectation peut-être inférieure, égale ou supérieure à l'année de sa recette. _(cf. fichier exemple du bilan financier)_
 
 # Financeur
 - Le nom doit être unique. _(Description des champs)_
