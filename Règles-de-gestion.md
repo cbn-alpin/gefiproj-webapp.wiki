@@ -34,6 +34,7 @@
 # Financement
 - Le statut d’un financement peut passer à “soldé” même si la différence (montant du financement - somme des recettes) est supérieure à 0. _(réunion du 6/11)_
 - Le statut peut passer directement de “actif non totalement rattaché” à “soldé”.  _(réunion du 6/11)_
+- Année de toutes ses recettes >= date arrêté ou commande (de son financement)
 
 ## Date limite de solde
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
