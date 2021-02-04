@@ -55,3 +55,9 @@
 
 # Financeur
 - Le nom doit être unique. _(Description des champs)_
+
+# Dépense
+- L'année doit être unique.
+
+# Recette comptable
+- L'année doit être unique.
