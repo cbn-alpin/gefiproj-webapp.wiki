@@ -35,18 +35,19 @@
 - Le statut d’un financement peut passer à “soldé” même si la différence (montant du financement - somme des recettes) est supérieure à 0. _(réunion du 6/11)_
 - Le statut peut passer directement de “actif non totalement rattaché” à “soldé”.  _(réunion du 6/11)_
 - Année de toutes ses recettes >= date arrêté ou commande (de son financement)
+- Le financement ne pourra être soldé que si la date de solde est définie. _(Mail du 3/2)_
 
 ## Date limite de solde
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
 
 ## Date de solde
-- La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11 + Description des champs)_
+- ~~La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11 + Description des champs)_~~ _(annulé dans mail du 3/2)_
 - Date de solde > Date arrêté ou commande. _(Description des champs)_
 
 # Recette
 - S’il y a 2 facturations dans l’année n pour un même contrat, les 2 facturations constituent une recette (de l’année) unique. _(note d'explication 2)_
 - On doit avoir somme des recettes <= montant du financement. _(Description des champs)_
-- Année >= date arrêté ou commande (de son financement). _(Description des champs)_
+- ~~Année >= date arrêté ou commande (de son financement). _(Description des champs)_~~ _(annulé dans mail du 3/2)_
 
 # Montant affecté
 - Montants affectés <= la recette correspondante. _(Description des champs)_
