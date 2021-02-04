@@ -47,7 +47,7 @@
 # Recette
 - S’il y a 2 facturations dans l’année n pour un même contrat, les 2 facturations constituent une recette (de l’année) unique. _(note d'explication 2)_
 - On doit avoir somme des recettes <= montant du financement. _(Description des champs)_
-- ~~Année >= date arrêté ou commande (de son financement). _(Description des champs)_~~ _(annulé dans mail du 3/2)_
+- Année >= date arrêté ou commande (de son financement). _(Description des champs)_
 
 # Montant affecté
 - Montants affectés <= la recette correspondante. _(Description des champs)_
