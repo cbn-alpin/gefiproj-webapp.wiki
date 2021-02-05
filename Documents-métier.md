@@ -1,6 +1,6 @@
 Référence tous les documents métier : CDC, explications, réunions, etc. 
 
-- Présentation du projet : [contexte](https://drive.google.com/drive/folders/16LCnVe6uExlTBslEfiUFioiIwAgYiSoq), [présentation à MIAGE](https://drive.google.com/drive/folders/16LCnVe6uExlTBslEfiUFioiIwAgYiSoq)
+- Présentation du projet : [contexte ("Proposition d’un projet de développement informatique avec le Master MIAGE de Grenoble")](https://drive.google.com/drive/folders/16LCnVe6uExlTBslEfiUFioiIwAgYiSoq), [présentation à MIAGE ("Miage 25-09-20")](https://drive.google.com/drive/folders/16LCnVe6uExlTBslEfiUFioiIwAgYiSoq)
 - [Cahier Des Charges](https://docs.google.com/document/d/1Mx5B2U2AV60yfyqLG241ogAd-b7ekUrh/edit)
 - [Description des entités (+RG)](https://docs.google.com/spreadsheets/d/1VdyDIp1q3fYUoiIKmnG9NoQpbZpL0zdE/edit?rtpof=true)
 - Notes explicatives : [n°1 (le 29/9/2020)](https://docs.google.com/document/d/1en7FLFitEKRavkx7x4g7TlLGeRuSSEA1/edit?rtpof=true), [n°2 (le 1/10)](https://docs.google.com/document/d/1Yy9-CvmuSczm35ptFAd-so0RWgxyLkAi/edit), [n°3 (le 6/10)](https://docs.google.com/document/d/10fKBnLlgoqcGyKWxukQAV43Icd0rg8S1/edit#heading=h.gjdgxs), [n°4 (le 3/2/2021)](https://docs.google.com/document/d/18yj4P3PqnMfzS1ShZlkP2C0CTQIqmz4i/edit)
