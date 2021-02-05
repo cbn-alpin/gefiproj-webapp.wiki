@@ -26,5 +26,5 @@ Concrètement, lorsqu’il s’agit d’une facture de prestation, la recette es
 ## Références
 - Réf1 : [Document issu du mail de Bertrand L. du 2/10/20](https://drive.google.com/file/d/18pTXInyc4iEQWEBs10Opmp3kUzs1so28/view?usp=sharing)
 - Réf2 : [Note d'explication n°3](https://drive.google.com/file/d/1b5KxsA24kuBbDK4Am7Ua3eavnXgH1fai/view?usp=sharing)
-- Réf3 : Compte rendu de la réunion du 14/10/20.
-- Réf4 : Compte rendu de la réunion du 08/01/21.
+- Réf3 : [Compte rendu de la réunion du 14/10/20](https://docs.google.com/document/d/1VzwZbz14MbLW4Dw9oCrQsNbDnTKqowiK/edit?usp=drive_web&ouid=104093839602007923803&rtpof=true).
+- Réf4 : [Compte rendu de la réunion du 08/01/21](https://docs.google.com/document/d/1bE7QXlxG841vNQhNxoNIH043K-ePK3gB/edit?usp=drive_web&ouid=104093839602007923803&rtpof=true).
