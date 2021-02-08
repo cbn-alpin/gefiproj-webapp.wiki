@@ -7,7 +7,7 @@
 # Bonnes pratiques
 - Utiliser la **CLI d'Angular**.
 - **Respecter la structure** fournie par l'équipe.
-- Suivre ces **recommandations** : [coder proprement](https://drive.google.com/file/d/1HM8CxBwhMtLN5msqiGhsFgY_Z8h8BgIu/view?usp=sharing), [plaquette écoconception](https://drive.google.com/drive/folders/1qYe6obhQ0bzNhfTpPvlQqfaRGlqxT7qe).
+- Suivre ces **recommandations** : [coder proprement](https://drive.google.com/file/d/1HM8CxBwhMtLN5msqiGhsFgY_Z8h8BgIu/view?usp=sharing), [plaquette écoconception](https://drive.google.com/file/d/1BFwBlmJV87ty7WYw-el4vfWyjGTiMMTk/view?usp=sharing).
 - Ne *commiter* que lorsque votre **code compile** et avec des tests unitaires *au vert* ; ou indiquer le dans le commentaire du *commit*.
 - Effectuer des **tests unitaires**, au moins pour les parties critiques.
 
