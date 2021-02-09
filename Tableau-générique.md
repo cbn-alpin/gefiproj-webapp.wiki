@@ -4,5 +4,5 @@
 ### Configuration (options)
 ### Actions (retourne un événement)
 ### Services (erreurs / types)
-## Évolution
+## Évolutions
 # WIP
