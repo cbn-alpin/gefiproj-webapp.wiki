@@ -1,5 +1,5 @@
 ## Motivations
-L'application développé utilise de nombreux tableaux pour présenter/manipuler diverses données. Nous avons fais le choix d'utiliser un composant générique afin de gérer ces différents tableaux. Cela implique, une phase de configuration pour assurer le bon fonctionnement des différents tableaux issue du tableau générique.
+L'application développée utilise de nombreux tableaux pour présenter/manipuler diverses données. Nous avons faits le choix d'utiliser un composant générique afin de gérer ses différents tableaux. Cela implique, une phase de configuration pour assurer le bon fonctionnement des différents tableaux issus du tableau générique.
 
 ## Fonctionnement
 Un système d'entrées / sorties est mis en place afin que toutes les modifications du tableaux soient géré par le composant parent (celui qui appel le tableau générique). <br>
