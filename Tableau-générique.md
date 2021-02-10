@@ -13,7 +13,7 @@ Si la ligne est mode en lecture alors les champs (input/checkbox) sont désactiv
 
 ### Entrées
 * ##### `title`: indique le nom du tableau
-* ##### `options`: indique les options du tableau
+* ##### `options`: indique les options du tableau (cf plus bas pour plus de détails)
 * ##### `isReadOnly`: indique que la seule action possible est la navigation (si la fonction `navigationUrlFt` est défini par le parent dans `options`)
 * ##### `showActions`: indique si la colonne actions est affiché dans le tableau
 * ##### `showDeleteAction`: indique si l'action de suppression est autorisé
@@ -28,7 +28,7 @@ Si la ligne est mode en lecture alors les champs (input/checkbox) sont désactiv
 L'objet `options` permet de configurer le tableau selon les données que l'on veut afficher.
 * ##### `dataSource`: indique les données à afficher (array)
 * ##### `defaultEntity`: indique les données par défaut utilisé lors de la création d'une entité. <br> Par exemple, avec `defaultEntity: {prenom: 'Fantomas'}` lorsque l'on va créer une nouvelle entité dans le tableau, la valeur par défaut pour `prenom` sera `Fantomas`.
-* ##### `entityTypes`: indique le type de l'entité et sa configuration chacune de ses propriétés
+* ##### `entityTypes`: indique le type de l'entité et sa configuration chacune de ses propriétés (cf plus bas pour plus de détails)
 * ##### `idPropertyName`: indique le nom de la propriété qui correspondant à l'id de l'entité; <br> Ce paramêtre est **obligatoire** pour pouvoir sélectionné la bonne entité dans le tableau
 * ##### `entitySelectBoxOptions`: indique les options de chaque `SelectBox` associè à une propriété de l'entité. <br> Par exemple, avec `dataSource: [{prenom: 'Marc', genre: 'Homme'}, {prenom: 'Sophie', genre: 'Femme']` on peut indiquer que le genre peut avoir seulement 2 valeurs possibles en rajoutant: `entitySelectBoxOptions: [{name: 'genre', values: [{id: 'Homme', label: 'Homme'}, {id: 'Femme', label: 'Femme'}]}]` (et avoir indiqué dans `entityTypes` que la proriété `genre` est de type `SELECTBOX`
 * ##### `entityPlaceHolders`: indique chaque `placeholders` (associè à une propriété de l'entité) à affiché lors de la création d'une entité. <br> Par exemple, avec `entityPlaceHolders: [{name: 'prenom', value: 'Ex: Romane'}]`
