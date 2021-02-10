@@ -18,7 +18,7 @@ Si la ligne est mode en lecture alors les champs (input/checkbox) sont désactiv
 ### Entrées
 * ##### `title`: indique le nom du tableau
 * ##### `options`: indique les options du tableau (cf plus bas pour plus de détails)
-* ##### `isReadOnly`: indique que la seule action possible est la navigation (si la fonction `navigationUrlFt` est défini par le parent dans `options`)
+* ##### `isReadOnly`: indique que la seule action possible est la navigation (si la fonction `navigationUrlFt` est défini par le parent dans `options` et que `showActions = true`)
 * ##### `showActions`: indique si la colonne actions est affiché dans le tableau
 * ##### `showDeleteAction`: indique si l'action de suppression est autorisé
 * ##### `showChangePwdAction`: indique si l'action de changement de mot de passe est autorisé
