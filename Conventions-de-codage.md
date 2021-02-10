@@ -12,7 +12,7 @@
 - Effectuer des **tests unitaires**, au moins pour les parties critiques.
 
 # Git
-L'équipe gère les branches en suivant le modèle **GitFlow**, en se limitant aux branches `master`, `develop` et aux branches de développement des features `feature/<id Jira>_..`. [Mémo](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
+L'équipe gère les branches en suivant le modèle **GitFlow**, en se limitant aux branches ~~`master`~~ `main` (nous utilisons la branche initiale, pour la production), `develop` et aux branches de développement des features `feature/<id Jira>_..`. [Mémo](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
 
 Gestion de sa branche :
 - (pt1) Création de sa branche de feature : `git flow feature start <id Jira>_..`
