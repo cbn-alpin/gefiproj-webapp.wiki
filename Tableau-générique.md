@@ -56,7 +56,7 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `startAction`: émet un événement lorsqu'on commence à créer ou éditer une entité
 * ##### `endAction`:  émet un événement lorsqu'on termine la création ou l'édition d'une entité
 
-### Services (erreurs / types)
+### Services
 * ##### `GenericTableService`: hum peut être inutile => tout mettre dans le composant
 * ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent/createEvent/deleteEvent)
 * ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
