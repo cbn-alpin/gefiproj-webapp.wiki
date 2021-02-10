@@ -37,8 +37,10 @@
 - Le statut peut passer directement de “actif non totalement rattaché” à “soldé”.  _(réunion du 6/11)_
 - Année de toutes ses recettes >= date arrêté ou commande (de son financement)
 - Le financement ne pourra être soldé que si la date de solde est définie. _(Mail du 3/2)_
+- Il est possible de solder un financement sans date arrêté ou commande. _(réunion du 8/2)_
 
-## Il est possible de solder un financement sans date arrêté ou commande. _(réunion du 8/2)_
+## Date arrêté ou commande
+- Cette date est facultative. _(réunion du 2/2)_
 
 ## Date limite de solde
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
