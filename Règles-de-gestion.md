@@ -27,6 +27,7 @@
 ## Statut
 - L'administrateur doit pouvoir modifier le statut du projet, même quand le projet est soldé.
 - Le statut « soldé » d’un projet doit empêcher toute modification. Néanmoins, le statut doit pouvoir être changé de manière à permettre, de manière exceptionnelle, des changements sous le statut « non soldé ». _(note d'explication 3)_
+- Un projet ne peut-être soldé que si tous ses financements sont soldés ; ou s'il n'en a pas.  _(réunion du 8/2)_
 
 ## Financements d'un projet
 - Un projet peut avoir plusieurs financements d'un même financeur. _(exemple d'un bilan de suivi des financements)_
@@ -37,6 +38,8 @@
 - Année de toutes ses recettes >= date arrêté ou commande (de son financement)
 - Le financement ne pourra être soldé que si la date de solde est définie. _(Mail du 3/2)_
 
+## Il est possible de solder un financement sans date arrêté ou commande. _(réunion du 8/2)_
+
 ## Date limite de solde
 - Date limite de solde > Date arrêté ou commande. _(note d'explication 3)_
 
@@ -44,14 +47,20 @@
 - ~~La date de solde ne peut-être définie que si le **statut du financement** est à “soldé”. _(réunion du 6/11 + Description des champs)_~~ _(annulé dans mail du 3/2)_
 - Date de solde > Date arrêté ou commande. _(Description des champs)_
 
+## Commentaire du responsable
+- Un responsable peut modifier les commentaires dédiés dans les financements de ses projets. S'il n'est pas administrateur il ne pourra modifier que cela sur ses projets. Il pourra le faire même si le financement est soldé. _(réunion du 8/2)_
+
 # Recette
 - S’il y a 2 facturations dans l’année n pour un même contrat, les 2 facturations constituent une recette (de l’année) unique. _(note d'explication 2)_
 - On doit avoir somme des recettes <= montant du financement. _(Description des champs)_
-- Année >= date arrêté ou commande (de son financement). _(Description des champs)_
+- Année >= date arrêté ou commande (de son financement). _(Description des champs)_ 
+Cette RG doit être vérifiée à la création/modification d'une recette ainsi qu'à la définition/modification de la date arrêté ou commande de son financement. _(réunion du 8/2)_
+- Interdire les modifications (modification, suppression, ajout) sur les recettes dont le projet est soldé. _(réunion du 8/2)_
 
 # Montant affecté
 - Montants affectés <= la recette correspondante. _(Description des champs)_
 - L'année d'affectation peut-être inférieure, égale ou supérieure à l'année de sa recette. _(cf. fichier exemple du bilan financier)_
+- Interdire les modifications (modification, suppression, ajout) sur les affectations dont le projet est soldé. _(réunion du 8/2)_
 
 # Financeur
 - Le nom doit être unique. _(Description des champs)_
