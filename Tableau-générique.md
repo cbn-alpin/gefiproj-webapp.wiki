@@ -8,7 +8,7 @@ Le tableau permet les actions suivantes: création, modification, suppression, s
 <br>
 Pour chaque actions un événement est déclenchée qui se traduit pas une sortie du tableau générique vers son composant parent. <br>
 <br>
-Lorsque la configuration est modifié par le composant parent, le tableau se recharge automatiquement. <br>
+Lorsque la configuration est modifié par le composant parent, le tableau se met à jour. <br>
 <br>
 Le tableau gère les champs suivants: nombre, texte, date, monnaie positive (euro), monnaie positive et négative, booléen, select box et zone de texte. <br>
 <br>
