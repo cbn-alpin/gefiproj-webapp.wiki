@@ -37,52 +37,16 @@ L'objet `options` permet de configurer le tableau selon les données que l'on ve
 
 #### Zoom sur `entityTypes`: 
 l'objet `entityTypes` permet de configurer divers comportement pour chaque propriété de l'entité.
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-  /**
-   * Titre de la colonne.
-   */
-  name: string;
-
-  /**
-   * Type de la donnée.
-   */
-  type: GenericTableCellType;
-
-  /**
-   * Nom de la propriété ciblée.
-   */
-  code?: string;
-
-  /**
-   * Indique si le trie doit être possible sur cet élément.
-   */
-  sortEnabled?: boolean;
-
-  /**
-   * Indique si la colonne n'est pas éditable
-   */
-  disableEditing?: boolean;
-
-  /**
-   * Contenu du tooltip à afficher dans le header
-   */
-  tooltipHeader?: string;
-
-  /**
-   * Ajoute une étoile rouge (icone) dans le header de la colonne lors de la modification/création d'une ligne du tableau
-   */
-  isMandatory?: boolean;
+* ##### `name`: indique le nom de la colonne
+* ##### `type`: indique le type de la colonne (nombre, monnaie, booléen, ...)
+* ##### `code`: indique le nom de la propriété
+* ##### `sortEnabled`: indique si le trie est possible sur le colonne
+* ##### `disableEditing`: indique si le champ est désactivé lors d'une édition ou d'une création
+* ##### `tooltipHeader`: indique le message à afficher lorsqu'on survol le header de la colonne
+* ##### `isMandatory`: indique si le champ est obligatoire (affiche une étoile rouge)
 
 ### Sorties
-### Configuration (options)
-### Actions (retourne un événement)
+
 ### Services (erreurs / types)
-## Évolutions
+
 # WIP
