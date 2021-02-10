@@ -31,24 +31,55 @@ L'objet `options` permet de configurer le tableau selon les données que l'on ve
 * ##### `entityPlaceHolders`: indique chaque `placeholders` (associè à une propriété de l'entité) à affiché lors de la création d'une entité. <br> Par exemple, avec `entityPlaceHolders: [{name: 'prenom', value: 'Ex: Romane'}]`
 * ##### `sortName`: indique le nom de la **colonne** à trié par défaut
 * ##### `sortDirection`: indique le sens du trie par défaut
-* ##### `navigationUrlFt`: 
+* ##### `navigationUrlFt`: indique un lien de navigation. Il faut définir un callback retournant une URL.
+* ##### `readOnlyFt`: indique si la propriété de l'entité est en lecture seule (le champ est désactivé)
+* ##### `readOnlyPropertyFt`: indique si la colonne (correspondante à la propriété en paramètre) de l'entité est en lecture seule  (le champ est désactivé)
+
+#### Zoom sur `entityTypes`: 
+l'objet `entityTypes` permet de configurer divers comportement pour chaque propriété de l'entité.
 * ##### ``: 
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+  /**
+   * Titre de la colonne.
+   */
+  name: string;
 
   /**
-   * Indique un lien de navigation. Il faut définir un callback retournant une URL.
+   * Type de la donnée.
    */
-  ?: (item: T) => string;
+  type: GenericTableCellType;
 
   /**
-   * Indique si l'item est en lecture seule.
-   * Note : cela n'empêche pas la suppression.
+   * Nom de la propriété ciblée.
    */
-  readOnlyFt?: (item: T) => boolean;
+  code?: string;
 
   /**
-   * Indique si la colonne (correspondante à la propriété en paramètre) de l'item est en lecture seule.
+   * Indique si le trie doit être possible sur cet élément.
    */
-  readOnlyPropertyFt?: (item: T, propertyName: string) => boolean;
+  sortEnabled?: boolean;
+
+  /**
+   * Indique si la colonne n'est pas éditable
+   */
+  disableEditing?: boolean;
+
+  /**
+   * Contenu du tooltip à afficher dans le header
+   */
+  tooltipHeader?: string;
+
+  /**
+   * Ajoute une étoile rouge (icone) dans le header de la colonne lors de la modification/création d'une ligne du tableau
+   */
+  isMandatory?: boolean;
+
 ### Sorties
 ### Configuration (options)
 ### Actions (retourne un événement)
