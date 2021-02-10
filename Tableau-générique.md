@@ -66,3 +66,10 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `GenericTableService`: regroupe des fonctions utiles au tableau générique
 * ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent / createEvent / deleteEvent)
 * ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
+
+### Initialisation
+Lors de l'initialisation du tableau (la première fois ou lorsque la configuration change), une copie des données sources est effectués. Cette copie permet de casser la référence entre les données du composant parent et les données du tableau. Ainsi, lorsqu'on modifie sans valider une entité, les données du composant parent ne seront pas affecté. <br>
+Ensuite, on crée l'objet qui va gérer le tableau générique grâce aux données source fournis. 
+Et une copie de cet objet est effectué afin de gérer les cas d'annulation lors d'une édition ou d'une création (il faut retrouver l'ancienne valeur)
+
+
