@@ -7,7 +7,9 @@ Le tableau permet les actions suivantes: création, modification, suppression, s
 Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie (Output) du tableau générique vers son composant parent. <br>
 Lorsque l'objet `options` est modifié par le composant parent, le tableau se recharge automatiquement. <br>
 Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area. <br>
-Chaque ligne du tableau possède un état: lecture, écriture ou création
+<br>
+Chaque ligne du tableau possède un état: lecture, écriture ou création. <br>
+Si la ligne est mode en lecture alors les champs (input/checkbox) sont désactivé sinon les champs (input/checkbox) sont activés
 
 ### Entrées
 * ##### `title`: indique le nom du tableau
