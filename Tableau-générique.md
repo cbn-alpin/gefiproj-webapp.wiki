@@ -3,9 +3,12 @@ L'application développé utilise de nombreux tableaux pour présenter/manipuler
 
 ## Comment ça fonctionne ?
 Un système d'entrées / sorties est mis en place afin que toutes les modifications du tableaux soient géré par le composant parent (celui qui appel le tableau générique). <br>
+<br>
 Le tableau permet les actions suivantes: création, modification, suppression, sélection, navigation, trie. <br>
-Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie (Output) du tableau générique vers son composant parent. <br>
+<br>
+Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie du tableau générique vers son composant parent. <br>
 Lorsque l'objet `options` est modifié par le composant parent, le tableau se recharge automatiquement. <br>
+<br>
 Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area. <br>
 <br>
 Chaque ligne du tableau possède un état: lecture, écriture ou création. <br>
