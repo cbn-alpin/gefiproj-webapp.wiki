@@ -9,7 +9,8 @@
 - **Respecter la structure** fournie par l'équipe.
 - Suivre ces **recommandations** : [coder proprement](https://drive.google.com/file/d/1HM8CxBwhMtLN5msqiGhsFgY_Z8h8BgIu/view?usp=sharing), [plaquette écoconception](https://drive.google.com/file/d/1BFwBlmJV87ty7WYw-el4vfWyjGTiMMTk/view?usp=sharing).
 - Ne *commiter* que lorsque votre **code compile** et avec des tests unitaires *au vert* ; ou indiquer le dans le commentaire du *commit*.
-- Effectuer des **tests unitaires**, au moins pour les parties critiques.
+- Effectuer des **tests unitaires**, au moins pour les parties critiques. Les vérifier avant de *merger* sur `develop` : `ng test`.
+- Utiliser régulièrement la commande de nettoyage automatique/vérification du code : `npx tslint src/**/*.ts --fix` et `ng lint --fix`.
 
 # Git
 L'équipe gère les branches en suivant le modèle **GitFlow**, en se limitant aux branches ~~`master`~~ `main` (nous utilisons la branche initiale, pour la production), `develop` et aux branches de développement des features `feature/<id Jira>_..`. [Mémo](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
