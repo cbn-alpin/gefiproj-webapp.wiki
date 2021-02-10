@@ -46,7 +46,39 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `isMandatory`: indique si le champ est obligatoire (affiche une étoile rouge)
 
 ### Sorties
+* ##### ``: 
+* ##### ``: 
+* ##### ``: 
+ @Output() changePwdEvent: EventEmitter<
+    GenericTableEntityEvent<T>
+  > = new EventEmitter<GenericTableEntityEvent<T>>();
 
+  @Output() editEvent: EventEmitter<
+    GenericTableEntityEvent<T>
+  > = new EventEmitter<GenericTableEntityEvent<T>>();
+
+  @Output() createEvent: EventEmitter<
+    GenericTableEntityEvent<T>
+  > = new EventEmitter<GenericTableEntityEvent<T>>();
+
+  @Output() deleteEvent: EventEmitter<
+    GenericTableEntityEvent<T>
+  > = new EventEmitter<GenericTableEntityEvent<T>>();
+
+  @Output() selectEvent: EventEmitter<
+    GenericTableEntityEvent<T>
+  > = new EventEmitter<GenericTableEntityEvent<T>>();
+
+  /**
+   * Notifie le composant parent que le trie a changé.
+   */
+  @Output() sortEvent = new EventEmitter<SortInfo>();
+
+  @Output() startEditEvent = new EventEmitter<T>();
+
+  @Output() startAction = new EventEmitter();
+
+  @Output() endAction = new EventEmitter();
 ### Services (erreurs / types)
 
 # WIP
