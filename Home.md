@@ -16,3 +16,4 @@ Le CBNA a identifié depuis quelques années un besoin de concevoir et développ
 - [**Architecture**](./Architecture)
 - [**Choix techniques**](./Choix-techniques)
 - [**Conventions de codage**](./Conventions-de-codage)
+- [**Tableau générique**](./Tableau-générique)
