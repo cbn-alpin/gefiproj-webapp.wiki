@@ -64,5 +64,5 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 
 ### Services
 * ##### `GenericTableService`: regroupe des fonctions utiles au tableau générique
-* ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent/createEvent/deleteEvent)
+* ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent / createEvent / deleteEvent)
 * ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
