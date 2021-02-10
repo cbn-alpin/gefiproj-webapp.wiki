@@ -6,17 +6,7 @@ Un système d'entrées / sorties est mis en place afin que toutes les modificati
 Le tableau permet les actions suivantes: création, modification, suppression, sélection, navigation, trie. <br>
 Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie (Output) du tableau générique vers son composant parent. <br>
 Lorsque l'objet `options` est modifié par le composant parent, le tableau se recharge automatiquement. <br>
-Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen
-
-NUMBER = 'number',
-  TEXT = 'string',
-  DATE = 'date',
-  CURRENCY = 'currency',
-  NEGATIVECURRENCY = 'negative-currency',
-  BOOLEAN = 'boolean',
-  SELECTBOX = 'selectbox',
-  TEXTAREA = 'textarea'
-
+Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area.
 
 ### Entrées
 * ##### `title`: indique le nom du tableau
