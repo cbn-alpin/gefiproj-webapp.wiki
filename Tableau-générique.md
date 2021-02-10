@@ -36,7 +36,7 @@ L'objet `options` permet de configurer le tableau selon les données que l'on ve
 * ##### `readOnlyPropertyFt`: indique si la colonne (correspondante à la propriété en paramètre) de l'entité est en lecture seule  (le champ est désactivé)
 
 #### Zoom sur `entityTypes`: 
-l'objet `entityTypes` permet de configurer divers comportement pour chaque propriété de l'entité.
+L'objet `entityTypes` permet de configurer divers comportement pour chaque propriété de l'entité.
 * ##### `name`: indique le nom de la colonne
 * ##### `type`: indique le type de la colonne (nombre, monnaie, booléen, ...)
 * ##### `code`: indique le nom de la propriété
