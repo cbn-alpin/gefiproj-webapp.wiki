@@ -25,38 +25,19 @@ Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(eu
 L'objet `options` permet de configurer le tableau selon les données que l'on veut afficher.
 * ##### `dataSource`: indique les données à afficher (array)
 * ##### `defaultEntity`: indique les données par défaut utilisé lors de la création d'une entité. <br> Par exemple, avec `defaultEntity: {prenom: 'Fantomas'}` lorsque l'on va créer une nouvelle entité dans le tableau, la valeur par défaut pour `prenom` sera `Fantomas`.
-* ##### `entityTypes`: indique la configuration de l'entité pour chacune de ses propriétés
+* ##### `entityTypes`: indique le type de l'entité et sa configuration chacune de ses propriétés
 * ##### `idPropertyName`: indique le nom de la propriété qui correspondant à l'id de l'entité; <br> Ce paramêtre est **obligatoire** pour pouvoir sélectionné la bonne entité dans le tableau
-* ##### `entitySelectBoxOptions`: indique les options de chaque `SelectBox` associè à une propriété de l'entité. <br> Par exemple, avec `dataSource: [{prenom: 'Marc', genre: 'Homme'}, {prenom: 'Sophie', genre: 'Femme']` on peut indiquer que le genre doit être saisi 
+* ##### `entitySelectBoxOptions`: indique les options de chaque `SelectBox` associè à une propriété de l'entité. <br> Par exemple, avec `dataSource: [{prenom: 'Marc', genre: 'Homme'}, {prenom: 'Sophie', genre: 'Femme']` on peut indiquer que le genre peut avoir seulement 2 valeurs possibles en rajoutant: `entitySelectBoxOptions: [{name: 'genre', values: [{id: 'Homme', label: 'Homme'}, {id: 'Femme', label: 'Femme'}]}]` (et avoir indiqué dans `entityTypes` que la proriété `genre` est de type `SELECTBOX`
+* ##### `entityPlaceHolders`: indique chaque `placeholders` (associè à une propriété de l'entité) à affiché lors de la création d'une entité. <br> Par exemple, avec `entityPlaceHolders: [{name: 'prenom', value: 'Ex: Romane'}]`
+* ##### `sortName`: indique le nom de la **colonne** à trié par défaut
+* ##### `sortDirection`: indique le sens du trie par défaut
+* ##### `navigationUrlFt`: 
 * ##### ``: 
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
-
-  /**
-   * Tableau des options pour chaque select box de l'entité T.
-   */
-  entitySelectBoxOptions?: EntitySelectBoxOptions<any>[];
-
-  /**
-   * Tableau des placeholders de l'entité T.
-   */
-  entityPlaceHolders?: EntityPlaceholder[];
-
-  /**
-   * Titre de la colonne à trier.
-   */
-  sortName?: string;
-
-  /**
-   * Sens du trie.
-   */
-  sortDirection?: SortDirection;
 
   /**
    * Indique un lien de navigation. Il faut définir un callback retournant une URL.
    */
-  navigationUrlFt?: (item: T) => string;
+  ?: (item: T) => string;
 
   /**
    * Indique si l'item est en lecture seule.
