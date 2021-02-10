@@ -1,7 +1,7 @@
 ## Motivations
 L'application développé utilise de nombreux tableaux pour présenter/manipuler diverses données. Nous avons fais le choix d'utiliser un composant générique afin de gérer ces différents tableaux. Cela implique, une phase de configuration pour assurer le bon fonctionnement des différents tableaux issue du tableau générique.
 
-## Comment ça fonctionne ?
+## Fonctionnement
 Un système d'entrées / sorties est mis en place afin que toutes les modifications du tableaux soient géré par le composant parent (celui qui appel le tableau générique). <br>
 <br>
 Le tableau permet les actions suivantes: création, modification, suppression, sélection, navigation, trie. <br>
@@ -63,6 +63,6 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `endAction`:  émet un événement lorsqu'on termine la création ou l'édition d'une entité
 
 ### Services
-* ##### `GenericTableService`: hum peut être inutile => tout mettre dans le composant
+* ##### `GenericTableService`: regroupe des fonctions utiles au tableau générique
 * ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent/createEvent/deleteEvent)
 * ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
