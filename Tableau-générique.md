@@ -6,7 +6,8 @@ Un système d'entrées / sorties est mis en place afin que toutes les modificati
 Le tableau permet les actions suivantes: création, modification, suppression, sélection, navigation, trie. <br>
 Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie (Output) du tableau générique vers son composant parent. <br>
 Lorsque l'objet `options` est modifié par le composant parent, le tableau se recharge automatiquement. <br>
-Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area.
+Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area. <br>
+Chaque ligne du tableau possède un état: lecture, écriture ou création
 
 ### Entrées
 * ##### `title`: indique le nom du tableau
@@ -46,39 +47,16 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `isMandatory`: indique si le champ est obligatoire (affiche une étoile rouge)
 
 ### Sorties
-* ##### ``: 
-* ##### ``: 
-* ##### ``: 
- @Output() changePwdEvent: EventEmitter<
-    GenericTableEntityEvent<T>
-  > = new EventEmitter<GenericTableEntityEvent<T>>();
+* ##### `changePwdEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors du changement du mot de passe
+* ##### `editEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de l'édition
+* ##### `createEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de la création
+* ##### `deleteEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de la création
+* ##### `selectEvent`: émet un événement avec l'entité ciblé en paramètre lors de la sélection
+* ##### `sortEvent`: émet un événement lorsqu'on veut trier une colonne
+* ##### `startAction`: émet un événement lorsqu'on commence à créer ou éditer une entité
+* ##### `endAction`:  émet un événement lorsqu'on termine la création ou l'édition d'une entité
 
-  @Output() editEvent: EventEmitter<
-    GenericTableEntityEvent<T>
-  > = new EventEmitter<GenericTableEntityEvent<T>>();
-
-  @Output() createEvent: EventEmitter<
-    GenericTableEntityEvent<T>
-  > = new EventEmitter<GenericTableEntityEvent<T>>();
-
-  @Output() deleteEvent: EventEmitter<
-    GenericTableEntityEvent<T>
-  > = new EventEmitter<GenericTableEntityEvent<T>>();
-
-  @Output() selectEvent: EventEmitter<
-    GenericTableEntityEvent<T>
-  > = new EventEmitter<GenericTableEntityEvent<T>>();
-
-  /**
-   * Notifie le composant parent que le trie a changé.
-   */
-  @Output() sortEvent = new EventEmitter<SortInfo>();
-
-  @Output() startEditEvent = new EventEmitter<T>();
-
-  @Output() startAction = new EventEmitter();
-
-  @Output() endAction = new EventEmitter();
 ### Services (erreurs / types)
-
-# WIP
+* ##### `GenericTableService`: hum peut être inutile => tout mettre dans le composant
+* ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent/createEvent/deleteEvent)
+* ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
