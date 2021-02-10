@@ -6,7 +6,8 @@ Un système d'entrées / sorties est mis en place afin que toutes les modificati
 <br>
 Le tableau permet les actions suivantes: création, modification, suppression, sélection, navigation, trie. <br>
 <br>
-Pour chaque actions déclenché un événement est déclenchée qui se traduit pas une sortie du tableau générique vers son composant parent. <br>
+Pour chaque actions un événement est déclenchée qui se traduit pas une sortie du tableau générique vers son composant parent. <br>
+<br>
 Lorsque l'objet `options` est modifié par le composant parent, le tableau se recharge automatiquement. <br>
 <br>
 Le tableau gère les `inputs` suivants: nombre, texte, date, monnaie positive(euro), monnaie positive et négative, booléen, select box et text area. <br>
