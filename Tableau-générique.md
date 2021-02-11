@@ -25,7 +25,7 @@ Si la ligne est en mode lecture alors les champs (input/checkbox) sont désactiv
 * ##### `showCreateAction`: indique si l'action de création est autorisée
 * ##### `showEditAction`: indique si l'action d'édition est autorisée
 * ##### `canSelect`: indique si la sélection d'une ligne est autorisée 
-* ##### `selectedRow`: indique la ligne a sélectionnée
+* ##### `selectedRow`: indique la ligne à sélectionner
 
 
 #### Zoom sur `options`: 
@@ -47,16 +47,16 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 * ##### `name`: indique le nom de la colonne
 * ##### `type`: indique le type de la colonne (nombre, monnaie, booléen, ...)
 * ##### `code`: indique le nom de la propriété
-* ##### `sortEnabled`: indique si le trie est possible sur le colonne
+* ##### `sortEnabled`: indique si le trie est possible sur la colonne
 * ##### `disableEditing`: indique si le champ est désactivé lors d'une édition ou d'une création
-* ##### `tooltipHeader`: indique le message à afficher lorsqu'on survol le header de la colonne
+* ##### `tooltipHeader`: indique le message à afficher lorsqu'on survole le header de la colonne
 * ##### `isMandatory`: indique si le champ est obligatoire (affiche une étoile rouge)
 
 ### Sorties
 * ##### `changePwdEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors du changement du mot de passe
 * ##### `editEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de l'édition
 * ##### `createEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de la création
-* ##### `deleteEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de la création
+* ##### `deleteEvent`: émet un événement avec l'entité ciblé en paramètre et une callback pour gérer les erreurs, lors de la suppression
 * ##### `selectEvent`: émet un événement avec l'entité ciblé en paramètre lors de la sélection
 * ##### `sortEvent`: émet un événement lorsqu'on veut trier une colonne
 * ##### `startAction`: émet un événement lorsqu'on commence à créer ou éditer une entité
@@ -64,12 +64,12 @@ L'objet `entityTypes` permet de configurer divers comportement pour chaque propr
 
 ### Services
 * ##### `GenericTableService`: regroupe des fonctions utiles au tableau générique
-* ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifié dans la callback de retour (editEvent / createEvent / deleteEvent)
-* ##### `GenericTableTypeService`: regroupe les fonctions pour identifié le type de la propriété (texte, nombre, monnaie, ...)
+* ##### `GenericTableErrorService`: regroupe les fonctions pour gérer les erreurs spécifiées dans la callback de retour (editEvent / createEvent / deleteEvent)
+* ##### `GenericTableTypeService`: regroupe les fonctions pour identifier le type de la propriété (texte, nombre, monnaie, ...)
 
 ### Initialisation
-Lors de l'initialisation du tableau (la première fois ou lorsque la configuration change), une **copie** des données sources est effectués. <br> Cette **copie** permet de casser la référence entre les données du composant parent et les données du tableau. Ainsi, lorsqu'on modifie sans valider une entité, les données du composant parent ne seront pas affecté. <br>
-Ensuite, on crée l'objet (`genericTableEntities`) qui va gérer le tableau générique grâce aux données source fournis. <br>
-Et une **copie** de cet objet (`genericTableEntitiesCopy`) est effectué afin de gérer les cas d'annulation lors d'une édition ou d'une création (il faut retrouver l'ancienne valeur)
+Lors de l'initialisation du tableau (la première fois ou lorsque la configuration change), une **copie** des données sources est effectuées. <br> Cette **copie** permet de casser la référence entre les données du composant parent et les données du tableau. Ainsi, lorsqu'on modifie sans valider une entité, les données du composant parent ne seront pas affectées. <br>
+Ensuite, on crée l'objet (`genericTableEntities`) qui va gérer le tableau générique grâce aux données fournies. <br>
+Et une **copie** de cet objet (`genericTableEntitiesCopy`) est effectuée afin de gérer les cas d'annulation lors d'une édition ou d'une création (il faut retrouver l'ancienne valeur).
 
 
