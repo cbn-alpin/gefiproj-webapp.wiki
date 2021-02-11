@@ -72,4 +72,10 @@ Lors de l'initialisation du tableau (la première fois ou lorsque la configurati
 Ensuite, on crée l'objet (`genericTableEntities`) qui va gérer le tableau générique grâce aux données fournies. <br>
 Et une **copie** de cet objet (`genericTableEntitiesCopy`) est effectuée afin de gérer les cas d'annulation lors d'une édition ou d'une création (il faut retrouver l'ancienne valeur).
 
+### Numeric Directive
+La directive `numeric` permet de saisir uniquement des chiffres.
+#### Options
+* ##### `decimals`: indique le nombre de décimal autorisé
+* ##### `year`: indique s'il faut accepter seulement les années
+* ##### `negative`: indique s'il faut accepter les nombres negatifs
 
