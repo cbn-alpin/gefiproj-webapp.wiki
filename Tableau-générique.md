@@ -74,7 +74,7 @@ Et une **copie** de cet objet (`genericTableEntitiesCopy`) est effectuée afin d
 
 ### Numeric directive
 La directive `numeric` permet de saisir uniquement des chiffres.
-#### Options
+#### Entrées
 * ##### `decimals`: indique le nombre de décimal autorisé
 * ##### `year`: indique s'il faut accepter seulement les années
 * ##### `negative`: indique s'il faut accepter les nombres negatifs
