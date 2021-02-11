@@ -17,6 +17,8 @@
 - Seuls les utilisateurs actifs peuvent être responsable sur un projet. Classer les propositions par ordre alphabétique de nom. _(Description des champs)_
 
 # Projet
+- On peut supprimer un projet uniquement si celui-ci ne possède aucun financement.
+- Un projet ne peut être affecter qu'à un utilisateur actif ou à un utilisateur inactif mais déjà responsable sur d'autres projets.
 ## Code
 - Son code doit être unique. _(Description des champs)_
 - Il s'agit de 5 chiffres. Les 2ers représentent l'année de création du projet, les autres un compteur. _(Description des champs & compte rendu de la réunion du 08/01/21)_
@@ -66,6 +68,7 @@ Cette RG doit être vérifiée à la création/modification d'une recette ainsi 
 
 # Financeur
 - Le nom doit être unique. _(Description des champs)_
+- Un financeur peut-être supprimer si seulement celui-ci n'est pas encore affecté à un financement.
 
 # Dépense
 - L'année doit être unique.
