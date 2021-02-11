@@ -8,7 +8,7 @@
 - **AuthService** : gère l'authentification de l'utilisateur, ainsi que son *Token* de connexion : `.login()`, `.logout()`, `.isAuthenticated()`, `.userAuth`, `.accessToken`. Note : il est possible de se brancher sur un Observable pour suivre les sessions (créations, fermetures) : `.userObservable`.
 - **IsAdministratorGuardService** : permet de vérifier si l'utilisateur est authentifié en tant qu'administrateur : `.isAdministrator()`. Sert également de *guard* sur les navigations.
 - **EnsureAuthenticatedService** : *guard* sur les navigations pour vérifier que l'utilisateur est authentifié.
-- **AuthenticationHttpInterceptorService** : Injecte le *Token* dans les requêtes et gère les erreurs 401 (erreur d'authentification) sur le serveur. Note : l'injection est actuellement désactivée au profit de la librairie *angular-jwt*.
+- **AuthenticationHttpInterceptorService** : Injecte le *Token* dans les requêtes et gère les erreurs 401 (erreur d'authentification) sur le serveur. Important : pour les end-points `/api/auth/*` cette injection est désactivée. Note : l'injection pourrait théoriquement être gérée par la librairie *angular-jwt* ; en l'état ce n'est pas le cas.
 - **PopupService** : permet d'afficher un message (une information ou une erreur) ponctuel (ou persistent jusqu'à un click) de type _snackbar_.
 - **SpinnerService** : permet d'afficher un spinner d'attente. Méthodes : `.show()`, `.hide()`.
 
@@ -28,3 +28,7 @@ A été retiré de la solution ! Il faut désormais utiliser un serveur local.
       "id_p": 1, ...`. Cela est pratiquement transparent pour les développeurs.~~
 
 ~~Pour davantage d'information, reportez-vous sur la page GitHub de la librairie.~~
+
+## Composants partagés
+- La **table générique** (`GenericTableComponent`) : facilite la gestion des affichages en table. Cf. [le détail](./Tableau-générique).
+- La **boîte de confirmation/dialogue** (`GenericDialogComponent`) : uniformise une demande de validation.
