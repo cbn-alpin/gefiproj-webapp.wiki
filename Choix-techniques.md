@@ -1,12 +1,15 @@
 # LocalStorage
-- token : stocke le *Token* de connexion fourni par le serveur.
+- **token** : stocke le *Token* de connexion fourni par le serveur.
+- **refreshToken** : stocke le *Refresh Token* permettant d'obtenir un nouveau *Token*.
+- **user** : stocke les informations sur l'utilisateur courant.
 
 # Services
 - **NavigationService** : facilite les changements de page, notamment vers la page de connexion (`.goToLogin()`).
-- **AuthService** : gère l'authentification de l'utilisateur, ainsi que son *Token* de connexion : `.login()`, `.logout()`, `.isAuthenticated()`, `.userAuth`, `.accessToken`. Note : il est possible de se brancher sur un Observable pour suivre les session (créations, fermetures) : `.userObservable`.
+- **AuthService** : gère l'authentification de l'utilisateur, ainsi que son *Token* de connexion : `.login()`, `.logout()`, `.isAuthenticated()`, `.userAuth`, `.accessToken`. Note : il est possible de se brancher sur un Observable pour suivre les sessions (créations, fermetures) : `.userObservable`.
 - **IsAdministratorGuardService** : permet de vérifier si l'utilisateur est authentifié en tant qu'administrateur : `.isAdministrator()`. Sert également de *guard* sur les navigations.
 - **EnsureAuthenticatedService** : *guard* sur les navigations pour vérifier que l'utilisateur est authentifié.
 - **AuthenticationHttpInterceptorService** : Injecte le *Token* dans les requêtes et gère les erreurs 401 (erreur d'authentification) sur le serveur. Note : l'injection est actuellement désactivée au profit de la librairie *angular-jwt*.
+- **PopupService** : permet d'afficher un message (une information ou une erreur) ponctuel (ou persistent jusqu'à un click) de type _snackbar_.
 - **SpinnerService** : permet d'afficher un spinner d'attente. Méthodes : `.show()`, `.hide()`.
 
 # Service de requêtes
