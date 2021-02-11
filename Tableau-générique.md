@@ -13,7 +13,7 @@ Lorsque la configuration est modifiée par le composant parent, le tableau se me
 Le tableau gère les champs suivants : nombre, texte, date, monnaie positive (euro), monnaie positive et négative, booléen, select box et zone de texte. <br>
 <br>
 Chaque ligne du tableau possède un état : lecture, écriture ou création. <br>
-Si la ligne est en mode lecture alors les champs (input/checkbox) sont désactivés sinon les champs (input/checkbox) sont activés.
+Si la ligne est en mode lecture alors les champs (input/checkbox) sont désactivés sinon les champs sont activés.
 
 ### Entrées
 * ##### `title`: indique le nom du tableau
