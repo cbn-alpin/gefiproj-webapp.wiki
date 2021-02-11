@@ -72,3 +72,11 @@ Cette RG doit être vérifiée à la création/modification d'une recette ainsi 
 
 # Recette comptable
 - L'année doit être unique.
+
+# Particularités
+## RG non embarquées, à développer
+- Un projet ne peut-être soldé que si tous ses financements sont soldés ; ou s'il n'en a pas. (réunion du 8/2)
+- Interdire les modifications (modification, suppression, ajout) sur les recettes dont le projet est soldé. (réunion du 8/2)
+
+## RG non déterminées, à définir
+- Préciser les modalités de suppression d'un projet + autres données en cascade. _([issue n°3](../../issues/3))_
