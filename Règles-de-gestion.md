@@ -78,4 +78,4 @@ Cette RG doit être vérifiée à la création/modification d'une recette ainsi 
 - Un projet ne peut-être soldé que si tous ses financements sont soldés ; ou s'il n'en a pas. _(réunion du 8/2)_
 
 ## RG non déterminées, à définir
-- Préciser les modalités de suppression d'un projet + autres données en cascade. _([issue n°3](../../issues/3))_
+- ~~Préciser les modalités de suppression d'un projet + autres données en cascade. _([issue n°3](../../issues/3))_~~ _(Annulé)_
