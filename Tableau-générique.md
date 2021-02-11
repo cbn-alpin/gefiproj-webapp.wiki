@@ -78,6 +78,6 @@ La directive `numeric` permet de saisir uniquement des chiffres.
 * ##### `decimals`: indique le nombre de décimal autorisé
 * ##### `year`: indique s'il faut accepter seulement les années
 * ##### `negative`: indique s'il faut accepter les nombres negatifs
-<br>
-Note: Si le champ de saisie accepte les nombres négatifs (`negative="true"`) alors il faut que le champ retourne un `string`. Le signe `-` n'est pas un nombre ainsi on aura une erreur dans le champ: `NaN`.
+
+**Note:** Si le champ de saisie accepte les nombres négatifs (`negative="true"`) alors il faut que le champ retourne un `string`. Le signe `-` n'est pas un nombre ainsi on aura une erreur dans le champ: `NaN`.
 
