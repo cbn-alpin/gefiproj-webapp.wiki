@@ -24,6 +24,7 @@ Si la ligne est en mode lecture alors les champs (input/checkbox) sont désactiv
 * ##### `showChangePwdAction`: indique si l'action de changement de mot de passe est autorisée
 * ##### `showCreateAction`: indique si l'action de création est autorisée
 * ##### `showEditAction`: indique si l'action d'édition est autorisée
+* ##### `disableAllActions`: indique si toutes les actions sont désactivées
 * ##### `canSelect`: indique si la sélection d'une ligne est autorisée 
 * ##### `selectedRow`: indique la ligne à sélectionner
 
