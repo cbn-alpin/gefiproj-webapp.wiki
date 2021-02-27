@@ -20,9 +20,12 @@
 ## Lexique
 - **Titrage** _(réf. : Réf1)_ : acte comptable qui **enregistre une recette et qui la rend quasi-définitive** (il y a toujours possibilité d’annuler un titre de recette mais c’est à éviter) **même si la recette n’est pas encaissée**.
 Concrètement, lorsqu’il s’agit d’une facture de prestation, la recette est titrée en même temps que la facturation (et donc avant encaissement). Lorsqu’il s’agit d’une demande d’acompte ou de solde pour une subvention, la recette est titrée à l’encaissement.
+
 ### Financement 
 - La **date de solde** d'un financement est la date effective où ce financement est considéré comme soldé.
 - La **date limite de solde** d’un financement est la date de solde prévisionnelle, en début du financement.
+- Le **numéro de titre** est un nombre de 0 à 100. “Titre” signifie recette/encaissement. Note : dans certains cas l’encaissement ne sera pas effectif.
+
 ### Financeur
 - Nom : "sigle" ou "libéllé simplifié" du financeur.
 - Ref de l'arrêté attributif : libellé du financeur tel que écrit dans l'arrêt attributif.
