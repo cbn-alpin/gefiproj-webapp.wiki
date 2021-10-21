@@ -4,7 +4,7 @@
 
 ### Comment saisir un nouveau ticket ?
 1. S'identifiez sur Github
-1. Rendez-vous sur la [page de gestion des tickets de ce dépôt Github](https://github.com/cbn-alpin/gn_module_conservation_strategy/issues) et ouvrez un nouveau ticket (bouton "*New issue*").
+1. Rendez-vous sur la [page de gestion des tickets de ce dépôt Github](https://github.com/cbn-alpin/gefiproj-webapp/issues) et ouvrez un nouveau ticket (bouton "*New issue*").
 1. Saisissez un titre court ("*Title*") et représentatif du problème
 1. Saisissez une description plus détaillée sous l'onget "*Write*". Et agrémentez ce texte de copie d'écran en glissant/déposant vos fichiers dans le même espace.
 1. Dans la colonne de droite, sélectionnez un label de type **outils** préfixé par **o:** pour localiser votre problème.
@@ -13,7 +13,7 @@
 
 ### Comment surveillez les nouveaux tickets ?
 1. S'identifiez sur Github
-1. Se rendre sur [le dépôt cbn-alpin/silene-geonature](https://github.com/cbn-alpin/gn_module_conservation_strategy)
+1. Se rendre sur [le dépôt cbn-alpin/gefiproj-webapp](https://github.com/cbn-alpin/gefiproj-webapp)
 1. Cliquer sur le bouton "Watch" en haut à droite de la page.
 
 
@@ -26,7 +26,7 @@ Nous utiliserons les labels suivant :
 - Priorite
 - Effort
 
-Il est possible de consulter le nombre de tickets associé à chaque label sur [la page dédiée](https://github.com/cbn-alpin/gn_module_conservation_strategy/labels). Cette page permet aussi d’accéder aux tickets liés à chaque label.
+Il est possible de consulter le nombre de tickets associé à chaque label sur [la page dédiée](https://github.com/cbn-alpin/gefiproj-webapp/labels). Cette page permet aussi d’accéder aux tickets liés à chaque label.
 
 ### Type [t] (#bfe5bf)
 
