@@ -10,7 +10,7 @@ Le CBNA a identifié depuis quelques années un besoin de concevoir et développ
 [GeFiProj](https://web.gefiproj.cbn-alpin.fr/)
 
 # Menu
-- [**Gestion des tickets et milestones](./Gestion-tickets-milestones)
+- [**Gestion des tickets et milestones**](./Gestion-tickets-milestones)
 - [**Lexique**](./Lexique)
 - [**Règles de gestion**](./Règles-de-gestion)
 - [**Documents métier**](./Documents-métier)
